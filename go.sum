@@ -44,8 +44,8 @@ github.com/mattn/go-sqlite3 v1.14.52 h1:wVbm2Qnf4OXkqhBTSPuCRZDRnxfbVrrmiCEroVdo
 github.com/mattn/go-sqlite3 v1.14.52/go.mod h1:6JTjA44L93a0QCyJef5YvlPoKXntQPjzWv5gtm9sB6w=
 github.com/montanaflynn/stats v0.14.0 h1:3HhlMGqjHZ49l7w74IjjIhYOQtkSAsFvErZCHXRYHrg=
 github.com/montanaflynn/stats v0.14.0/go.mod h1:xmkP2Ib5njMgVeJreDr/tf5J0G+/i/ijWpSH/3IBRsE=
-github.com/mrz1836/go-logger v1.0.7 h1:PgXDymiAcUbJW8NGlilW71fCgMykZ4qBmJ0Sxn4yWqA=
-github.com/mrz1836/go-logger v1.0.7/go.mod h1:DOxv9KK+y+waTh8Oo02Uubxj25QTXTXiZ6+0NxbVL34=
+github.com/mrz1836/go-logger v1.0.8 h1:Fz9kAIe1Z4+ee0tFLAM2TWLp98cLOoN1iJUD56P4dN4=
+github.com/mrz1836/go-logger v1.0.8/go.mod h1:DOxv9KK+y+waTh8Oo02Uubxj25QTXTXiZ6+0NxbVL34=
 github.com/newrelic/go-agent/v3 v3.46.0 h1:wCGK9M6f04H5VSMi/FASHnY8+udo8NZDGQPFoDndBoc=
 github.com/newrelic/go-agent/v3 v3.46.0/go.mod h1:IJ+4fk/lr7FksD8pNeV/pJIEEALWdVOHnzuvhhpdYxc=
 github.com/newrelic/go-agent/v3/integrations/nrmongo v1.1.6 h1:7acui319PkpCFv3GVe5PD2lHY+VC8P+HawkB3vHdNNU=
